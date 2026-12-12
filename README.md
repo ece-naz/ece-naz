@@ -2,10 +2,7 @@
 
 **Veri Bilimi ve Analitiği Öğrencisi** · Burdur Mehmet Akif Ersoy Üniversitesi (MAKÜ)
 
-Veri analizi, makine öğrenimi ve yapay zeka destekli ürün geliştirme alanlarında çalışıyorum. **Antigravity** gibi yeni nesil yapay zeka geliştirme araçlarıyla fikirden çalışan ürüne uzanan veri ve web projeleri üretiyorum.
-
-[![Portfolyo Sitem](https://img.shields.io/badge/🌐_Portfolyo_Sitem-ece--naz.github.io-0f766e?style=for-the-badge)](https://ece-naz.github.io/)
-[![Pac-Man Oyna](https://img.shields.io/badge/🎮_Pac--Man_Oyna-Portfolyoda_Dene-111827?style=for-the-badge)](https://ece-naz.github.io/#pacman)
+Veri analizi, makine öğrenimi ve yapay zekâ destekli ürün geliştirme alanlarında çalışıyorum. **Antigravity** gibi yeni nesil yapay zekâ geliştirme araçlarıyla fikirden çalışan ürüne uzanan veri ve web projeleri üretiyorum.
 
 ---
 
@@ -61,7 +58,7 @@ Veri analizi, makine öğrenimi ve yapay zeka destekli ürün geliştirme alanla
 
 ---
 
-## 👾 GitHub Katkı Pac-Man
+## 👾 Katkı Yolculuğum
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ece-naz/ece-naz/output/pacman-contribution-graph-dark.svg" />
